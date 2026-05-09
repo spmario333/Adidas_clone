@@ -19,11 +19,7 @@ export default function Home() {
         </p>
       </div>
       <Navbar />
-      <div className="bg-zinc-300">
-        <p className="text-zinc-950 text-center p-2 text-xs font-bold cursor-pointer">
-          Save 25% on full price and sale items only in the app.
-        </p>
-      </div>
+      
       <div className="flex relative h-[95vh]">
         <Image
           src="/fondo.jpg"
