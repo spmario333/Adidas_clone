@@ -32,7 +32,7 @@ const product = [
 
 
 
-export const CardProduct = () => {
+export const CardProductHome = () => {
     return (
         <div className='bg-gray-50 mx-[8%] py-[4%]'>
             <div className='grid grid-cols-4 gap-3.5'>

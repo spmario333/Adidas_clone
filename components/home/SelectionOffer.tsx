@@ -5,61 +5,61 @@ import Image from 'next/image';
 
 
 const select = [
-    {
-        ruta: '/5.jpg',
-        title: 'ARGENTINA',
+  {
+    ruta: '/5.jpg',
+    title: 'ARGENTINA',
 
-    },
-    {
-        ruta: '/6.jpg',
-        title: 'MEXICO',
+  },
+  {
+    ruta: '/6.jpg',
+    title: 'MEXICO',
 
-    },
-    {
-        ruta: '/7.jpg',
-        title: 'COLOMBIA',
+  },
+  {
+    ruta: '/7.jpg',
+    title: 'COLOMBIA',
 
-    },
-    {
-        ruta: '/8.jpg',
-        title: 'ALEMANIA',
+  },
+  {
+    ruta: '/8.jpg',
+    title: 'ALEMANIA',
 
-    },
-    {
-        ruta: '/9.jpg',
-        title: 'ESPAÑA',
+  },
+  {
+    ruta: '/9.jpg',
+    title: 'ESPAÑA',
 
-    },
-    {
-        ruta: '/10.jpg',
-        title: 'ITALIA',
+  },
+  {
+    ruta: '/10.jpg',
+    title: 'ITALIA',
 
-    },
-    {
-        ruta: '/11.jpg',
-        title: 'JAPON',
+  },
+  {
+    ruta: '/11.jpg',
+    title: 'JAPON',
 
-    },
-    {
-        ruta: '/12.jpg',
-        title: 'BELGICA',
+  },
+  {
+    ruta: '/12.jpg',
+    title: 'BELGICA',
 
-    },
-    {
-        ruta: '/13.jpg',
-        title: 'SUECIA',
+  },
+  {
+    ruta: '/13.jpg',
+    title: 'SUECIA',
 
-    },
-    {
-        ruta: '/14.jpg',
-        title: 'CHILE',
+  },
+  {
+    ruta: '/14.jpg',
+    title: 'CHILE',
 
-    },
-    {
-        ruta: '/15.jpg',
-        title: 'PERU',
+  },
+  {
+    ruta: '/15.jpg',
+    title: 'PERU',
 
-    },
+  },
 
 ]
 
@@ -69,6 +69,8 @@ export const SelectionOffer = () => {
 
   return (
     <div className="relative mx-[8%] mt-8 mb-16">
+      <h3 className="text-gray-950 text-4xl mx-[8%] font-bold">SHOP FIFA WORLD CUP 26™</h3>
+
       {/* Viewport */}
       <div className="overflow-hidden" ref={emblaRef}>
         <div className="flex gap-2.5">   {/* container */}

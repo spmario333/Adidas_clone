@@ -4,14 +4,14 @@ import React from 'react'
 import { FaFacebook } from 'react-icons/fa'
 import { FaInstagram, FaPinterest, FaTiktok, FaTwitter, FaX, FaYoutube } from 'react-icons/fa6'
 
-export const AboutUs = () => {
+export const Footer = () => {
   return (
     <div className='bg-black'>
       <div className='flex bg-emerald-800 text-gray-50 items-center justify-center py-10 gap-8'>
         <h1 className='text-2xl pt-5 uppercase'>JOIN OUR ADICLUB & GET 15% OFF</h1>
         <button className='cursor-pointer flex border bg-white text-gray-950 px-6 py-3 shadow-[4px_4px_0px_0px_rgba(0,0,0,0.9)] transition-all hover:shadow-[2px_2px_0px_0px_rgba(0,0,0,0.25)] hover:translate-x-0.5 hover:translate-y-0.5'>SHOP NOW <MoveRight /></button>
       </div>
-      <div className='text-gray-100 flex justify-self-center  w-[60%] py-10 text-xl'>
+      <div className='text-gray-100 flex justify-self-center py-[5%] text-xl'>
         <div className='flex flex-col w-1/6 gap-2.5 pl-4'>
           <h3 className='uppercase font-bold'>Products</h3>
           <Link className='text-[16px]' href={"#"}>Shoes</Link>
@@ -86,18 +86,18 @@ export const AboutUs = () => {
         </div>
         <div className='flex flex-col w-1/6 gap-2.5 pl-4'>
           <h3>FOLLOW US</h3>
-          <FaFacebook/>
-          <FaInstagram/>
-          <FaTwitter/>
-          <FaPinterest/>
-          <FaTiktok/>
-          <FaYoutube/>
+          <FaFacebook />
+          <FaInstagram />
+          <FaTwitter />
+          <FaPinterest />
+          <FaTiktok />
+          <FaYoutube />
         </div>
       </div>
-      <hr className='border-gray-300'/>
+      <hr className='border-gray-300' />
       <div className='py-10'>
         <h2 className='text-xs font-bold text-center'>© 2026 adidas America, Inc.</h2>
-        
+
       </div>
     </div>
   )
